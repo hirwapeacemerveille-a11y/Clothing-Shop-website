@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M&R LUXE | Urban Threads</title>
+    <link rel="stylesheet" href="salvi.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+
+        <div class="logo" onclick="showSection('home')">M&R<span>LUXE</span></div>
+        <div class="nav-links">
+            <a onclick="showSection('home')">Home</a>
+            <a onclick="showSection('products')">Products</a>
+            <a onclick="showSection('about')">About</a>
+            <a onclick="showSection('contact')">Contact</a>
+            <a onclick="showSection('admin')" class="highlight">Upload</a>
+        </div>
+        <div class="cart-status" id="cart-count">
+            <i class="fas fa-shopping-bag"></i> <span>0</span>
+        </div>
+    </nav>
+
+    <main id="home" class="page-section active">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Streetwear • Kigali • Luxury</p>
+                <h1>Urban essentials for the bold.</h1>
+                <p>Discover modern streetwear silhouettes designed to move with your life.</p>
+                <button class="primary-btn" onclick="showSection('products')">Shop the Collection</button>
+            </div>
+            <div class="hero-image"></div>
+        </section>
+    </main>
+
+    <section id="products" class="page-section">
+        <div class="section-header">
+            <h2>Featured Pieces</h2>
+            <p>Premium drops from our latest streetwear collection.</p>
+        </div>
+        <div id="product-display" class="grid"></div>
+    </section>
+
+    <section id="about" class="page-section">
+        <div class="content-card">
+            <h2>Our Story</h2>
+            <p>M&R LUXE launched with one mission: to make premium urban fashion accessible, modern, and built to last. We blend bold silhouettes with durable fabrics, creating garments that look confident on the streets of Kigali and beyond.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="page-section">
+        <div class="content-card contact-card">
+            <h2>Contact</h2>
+            <p>Have a question about a drop, collaboration, or custom order? Reach our team directly.</p>
+            <div class="contact-grid">
+                <div><strong>Email</strong><p>supply@mrluxe.com</p></div>
+                <div><strong>Phone</strong><p>+250 788 918 069</p></div>
+                <div><strong>Location</strong><p>Kigali, Rwanda</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="admin" class="page-section">
+        <div class="upload-box">
+            <h2>Inventory Manager</h2>
+            <p>Add new items to your online showroom instantly.</p>
+            <div class="form-group">
+                <label>Product Name</label>
+                <input type="text" id="prodName" placeholder="e.g. Classic Dark Hoodie">
+            </div>
+            <div class="form-group">
+                <label>Price (RWF)</label>
+                <input type="text" id="prodPrice" placeholder="35,000">
+            </div>
+            <div class="form-group">
+                <label>Product Image</label>
+                <input type="file" id="prodFile" accept="image/*">
+            </div>
+            <button class="primary-btn" onclick="uploadProduct()">Publish Piece</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 M&R LUXE • Streetwear Authority</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" integrity="sha512-p3IkS4FxfE+S4fd6P7nSrifV/S56dHJ5BWU8GyMwV0JgQ1dB8z7ZSWbEH3g8NZJuUqAOx75Ff6O7kGz9Thied+A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="app.js"></script>
+</body>
+</html>
